@@ -3,7 +3,8 @@ from dotenv import load_dotenv
 
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_openai import OpenAIEmbeddings, ChatOpenAI
+from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_groq import ChatGroq
 from langchain_community.vectorstores import FAISS
 from rank_bm25 import BM25Okapi
 from sentence_transformers import CrossEncoder
@@ -19,8 +20,8 @@ app = FastAPI()
 
 vector_db = None
 
-llm = ChatOpenAI(
-    model="gpt-4o-mini",
+llm = ChatGroq(
+    model="openai/gpt-oss-20b",
     temperature=0
 )
 reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
@@ -69,7 +70,7 @@ def upload_document(text: str):
         print(f"\nCHUNK {i+1}")
         print(doc.page_content[:500])
 
-    embeddings = OpenAIEmbeddings()
+    embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
     vector_db = FAISS.from_documents(docs, embeddings)
 

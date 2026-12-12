@@ -1,0 +1,42 @@
+NITHISH C
+Generative AI Engineer
+Location: Bengaluru, India | Email: nithish.c@example.com | LinkedIn: linkedin.com/in/nithish-c
+
+PROFESSIONAL SUMMARY
+Generative AI Engineer with 3+ years of experience designing and deploying production-ready LLM applications, Retrieval-Augmented Generation (RAG) pipelines, and scalable REST APIs using Python, FastAPI, LangChain, FAISS, and Docker.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, SQL, C++, Bash
+- Generative AI & LLM Frameworks: LangChain, OpenAI API (GPT-4o-mini, OpenAI Embeddings), Prompt Engineering, RAG, Hybrid Search (FAISS + BM25), Cross-Encoder Reranking (Sentence Transformers)
+- Backend & Frontend: FastAPI, Uvicorn, Streamlit, REST APIs, Pydantic
+- Vector Databases & Search: FAISS, BM25 (rank-bm25), ChromaDB
+- Cloud & DevOps: AWS (EC2, S3, Lambda), Azure (OpenAI Service), GCP (Cloud Run), Docker, Git, GitHub
+- Machine Learning & Data: Scikit-learn, Pandas, NumPy, PyPDF, HuggingFace Transformers
+
+PROFESSIONAL EXPERIENCE
+1. Generative AI Engineer | TechNova AI Solutions (2023 - Present)
+   - Designed and deployed a production-style Resume RAG Chatbot using FastAPI, Streamlit, LangChain, FAISS, BM25 Hybrid Search, and Cross-Encoder Reranking.
+   - Reduced hallucination rates by implementing strict context-only prompting (temperature=0) and verifiable source citations.
+   - Containerized backend microservices with Docker and deployed on AWS EC2.
+
+2. Python & ML Developer | DataCraft Analytics (2021 - 2023)
+   - Built automated document processing pipelines for PDF invoices and bank statements using PyPDF and Python.
+   - Developed RESTful APIs with FastAPI to serve machine learning models for customer churn prediction (Random Forest, XGBoost, Logistic Regression).
+   - Collaborated with cross-functional teams to integrate SQL databases and cloud storage (AWS S3).
+
+KEY PROJECTS
+1. Resume RAG Chatbot
+   - Technologies: Python, FastAPI, Streamlit, LangChain, OpenAI GPT-4o-mini, FAISS, BM25, Cross-Encoder (ms-marco-MiniLM-L-6-v2), Docker.
+   - Features: Multi-document PDF/TXT upload, RecursiveCharacterTextSplitter chunking, Hybrid Search, Cross-Encoder reranking, and source citation panel.
+
+2. Intelligent Invoice & Financial Document Extractor
+   - Technologies: Python, PyPDF, FastAPI, OpenAI Embeddings, FAISS.
+   - Features: Automated extraction of vendor details, line items, totals, and transaction summaries from PDF documents.
+
+EDUCATION
+B.E. in Computer Science and Engineering | Visvesvaraya Technological University (2017 - 2021)
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner
+- DeepLearning.AI: Building Systems with the ChatGPT API
+- LangChain for LLM Application Development

@@ -1,0 +1,108 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 1925 >>
+stream
+BT
+/F1 10 Tf
+45 755 Td
+14 TL
+(TAX INVOICE #INV-2026-0412 \(Page 1 of 2\)) Tj
+T* (========================================================================) Tj
+T* (Vendor: CloudScale AI Services Pvt. Ltd.) Tj
+T* (GSTIN: 29AABCC1234D1Z5 | PAN: AABCC1234D) Tj
+T* (Address: 42 Tech Park, Outer Ring Road, Bengaluru 560103, India) Tj
+T* (Email: billing@cloudscale-ai.example.com | Phone: +91-80-4000-1234) Tj
+T* () Tj
+T* (Bill To: TechNova AI Solutions Pvt. Ltd.) Tj
+T* (Attn: Nithish C \(Generative AI Lead\)) Tj
+T* (Address: 88 Innovation Hub, Indiranagar, Bengaluru 560038, India) Tj
+T* (Invoice Date: 2026-12-01 | Due Date: 2026-12-15 | Terms: Net 14) Tj
+T* (Purchase Order: PO-TN-2026-889 | Currency: USD) Tj
+T* (========================================================================) Tj
+T* (ITEMIZED CHARGES - AI & CLOUD INFRASTRUCTURE) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (1. OpenAI GPT-4o-mini API Usage \(18.5M input / 4.2M output tokens\)) Tj
+T* (   Qty: 1 | Unit Price: $145.00 | Line Total: $145.00) Tj
+T* (2. OpenAI text-embedding-ada-002 Vector Indexing \(12M tokens\)) Tj
+T* (   Qty: 1 | Unit Price: $35.00  | Line Total: $35.00) Tj
+T* (3. AWS EC2 c6i.xlarge Instance \(Backend FastAPI + Cross-Encoder, 720 hrs\)) Tj
+T* (   Qty: 1 | Unit Price: $124.00 | Line Total: $124.00) Tj
+T* (4. AWS S3 Standard Storage & Data Transfer \(250 GB\)) Tj
+T* (   Qty: 1 | Unit Price: $18.50  | Line Total: $18.50) Tj
+T* (5. Azure OpenAI Backup Endpoint & Failover Quota) Tj
+T* (   Qty: 1 | Unit Price: $60.00  | Line Total: $60.00) Tj
+T* (6. Docker Hub Pro & Private Container Registry \(5 seats\)) Tj
+T* (   Qty: 1 | Unit Price: $25.00  | Line Total: $25.00) Tj
+T* (7. Managed Monitoring & Log Retention \(Datadog / CloudWatch\)) Tj
+T* (   Qty: 1 | Unit Price: $42.50  | Line Total: $42.50) Tj
+T* (------------------------------------------------------------------------) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1687 >>
+stream
+BT
+/F1 10 Tf
+45 755 Td
+14 TL
+(TAX INVOICE #INV-2026-0412 \(Page 2 of 2\)) Tj
+T* (========================================================================) Tj
+T* (COST SUMMARY & TAX BREAKDOWN) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (Subtotal \(Before Tax\):                           $450.00) Tj
+T* (Volume Loyalty Discount \(5%\):                    -$22.50) Tj
+T* (Taxable Amount:                                  $427.50) Tj
+T* (CGST \(9%\):                                        $38.48) Tj
+T* (SGST \(9%\):                                        $38.48) Tj
+T* (Total Tax \(18% GST\):                              $76.96) Tj
+T* (TOTAL AMOUNT DUE:                                $504.46) Tj
+T* (Amount Paid:                                       $0.00) Tj
+T* (Balance Due:                                     $504.46) Tj
+T* (Payment Status: Pending \(Due by 2026-12-15\)) Tj
+T* () Tj
+T* (PAYMENT INSTRUCTIONS) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (Bank Name: Global Tech Bank | Account Name: CloudScale AI Services) Tj
+T* (Account Number: 998877665544 | IFSC: GTBK0000102 | SWIFT: GTBKINBB) Tj
+T* (Please quote Invoice #INV-2026-0412 on all wire/NEFT transfers.) Tj
+T* () Tj
+T* (TERMS & CONDITIONS) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (1. Late payments beyond 2026-12-15 incur a 1.5% monthly finance charge.) Tj
+T* (2. API token overages are billed at standard published tier rates.) Tj
+T* (3. Disputed line items must be reported within 7 business days.) Tj
+T* (4. This is a computer-generated invoice and requires no signature.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000002294 00000 n 
+0000002420 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4159
+%%EOF

@@ -183,27 +183,33 @@ Relevant chunks are displayed as sources.
 
 resume-rag-chatbot/
 
-├── frontend.py
+├── [frontend.py](frontend.py)
 
-├── backend.py
+├── [backend.py](backend.py)
 
-├── requirements.txt
+├── [requirements.txt](requirements.txt)
 
-├── Dockerfile
+├── [Dockerfile](Dockerfile)
 
-├── README.md
+├── [README.md](README.md)
 
-├── .gitignore
+├── [Project_Documentation.md](Project_Documentation.md)
 
-├── .dockerignore
+├── [.gitignore](.gitignore)
 
-├── data/
+├── [.dockerignore](.dockerignore)
 
-├── docs/
+├── [data/](data/)
 
-│ └── NOTES.md
+│ ├── [sample_resume.txt](data/sample_resume.txt)
 
-└── archive/
+│ ├── [sample_invoice.pdf](data/sample_invoice.pdf)
+
+│ └── [sample_bank_statement.pdf](data/sample_bank_statement.pdf)
+
+└── [docs/](docs/)
+
+│ └── [NOTES.md](docs/NOTES.md)
 
 ---
 
@@ -235,7 +241,11 @@ source .venv/bin/activate
 
 ## Install Dependencies
 
+Installs packages listed in [requirements.txt](requirements.txt):
+
+```bash
 pip install -r requirements.txt
+```
 
 ---
 
@@ -249,7 +259,11 @@ OPENAI_API_KEY=your_api_key_here
 
 # ▶️ Run Backend
 
+Runs [backend.py](backend.py):
+
+```bash
 uvicorn backend:app --reload
+```
 
 Backend URL:
 
@@ -263,7 +277,11 @@ http://127.0.0.1:8000/docs
 
 # ▶️ Run Frontend
 
+Runs [frontend.py](frontend.py):
+
+```bash
 streamlit run frontend.py
+```
 
 Frontend URL:
 
@@ -273,13 +291,19 @@ http://localhost:8501
 
 # 🐳 Docker
 
+Uses [Dockerfile](Dockerfile) and [.dockerignore](.dockerignore):
+
 ## Build Image
 
+```bash
 docker build -t resume-rag-api .
+```
 
 ## Run Container
 
+```bash
 docker run -p 8000:8000 --env-file .env resume-rag-api
+```
 
 ---
 

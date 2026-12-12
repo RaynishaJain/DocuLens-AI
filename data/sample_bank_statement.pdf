@@ -1,0 +1,104 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 2046 >>
+stream
+BT
+/F1 10 Tf
+45 755 Td
+14 TL
+(MONTHLY BANK STATEMENT - NOVEMBER 2026 \(Page 1 of 2\)) Tj
+T* (========================================================================) Tj
+T* (Bank: Global Tech Bank | Branch: Bengaluru Main \(IFSC: GTBK0000102\)) Tj
+T* (Account Holder: Nithish C) Tj
+T* (Account Number: XXXX-XXXX-4829 | Account Type: Savings Premium) Tj
+T* (Statement Period: 2026-11-01 to 2026-11-30 | Currency: USD) Tj
+T* (========================================================================) Tj
+T* (ACCOUNT SUMMARY) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (Opening Balance \(2026-11-01\):   $4,500.00) Tj
+T* (Total Credits \(Deposits\):       $4,250.00) Tj
+T* (Total Debits \(Withdrawals\):     $1,682.50) Tj
+T* (Closing Balance \(2026-11-30\):   $7,067.50) Tj
+T* (========================================================================) Tj
+T* (TRANSACTION HISTORY \(PART 1\)) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (Date        Description                         Debit     Credit    Balance) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (2026-11-01  Opening Balance                     -         -         $4,500.00) Tj
+T* (2026-11-03  Salary Credit - TechNova AI         -         $3,200.00 $7,700.00) Tj
+T* (2026-11-04  Apartment Rent - Indiranagar        $950.00   -         $6,750.00) Tj
+T* (2026-11-06  AWS Cloud Services \(EC2/S3\)         $85.00    -         $6,665.00) Tj
+T* (2026-11-08  Grocery & Dining - FreshMart        $112.50   -         $6,552.50) Tj
+T* (2026-11-10  OpenAI API Billing                  $45.00    -         $6,507.50) Tj
+T* (2026-11-12  Fiber Internet & Mobile Plan        $55.00    -         $6,452.50) Tj
+T* (2026-11-15  Freelance RAG Consulting \(Client A\) -         $650.00   $7,102.50) Tj
+T* (2026-11-17  Docker & GitHub Copilot Sub         $29.00    -         $7,073.50) Tj
+T* (2026-11-19  Electricity & Utilities             $68.00    -         $7,005.50) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1758 >>
+stream
+BT
+/F1 10 Tf
+45 755 Td
+14 TL
+(MONTHLY BANK STATEMENT - NOVEMBER 2026 \(Page 2 of 2\)) Tj
+T* (========================================================================) Tj
+T* (TRANSACTION HISTORY \(PART 2\)) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (Date        Description                         Debit     Credit    Balance) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (2026-11-21  Coursera / DeepLearning.AI Course   $49.00    -         $6,956.50) Tj
+T* (2026-11-23  BookStore - Designing LLM Systems   $38.00    -         $6,918.50) Tj
+T* (2026-11-25  AI Workshop Speaking Honorarium     -         $400.00   $7,318.50) Tj
+T* (2026-11-27  RideShare & Commute                 $64.00    -         $7,254.50) Tj
+T* (2026-11-29  Health Insurance Premium            $187.00   -         $7,067.50) Tj
+T* (------------------------------------------------------------------------) Tj
+T* () Tj
+T* (SPENDING BY CATEGORY \(NOVEMBER 2026\)) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (- Housing & Utilities \(Rent, Power, Internet\):   $1,073.00 \(63.8%\)) Tj
+T* (- Cloud, AI APIs & Dev Tools \(AWS, OpenAI, etc\):   $159.00 \( 9.4%\)) Tj
+T* (- Insurance & Healthcare:                          $187.00 \(11.1%\)) Tj
+T* (- Groceries, Dining & Commute:                     $176.50 \(10.5%\)) Tj
+T* (- Learning & Books:                                 $87.00 \( 5.2%\)) Tj
+T* () Tj
+T* (IMPORTANT NOTICES) Tj
+T* (------------------------------------------------------------------------) Tj
+T* (1. Interest earned for November 2026 will be credited on 2026-12-01.) Tj
+T* (2. Please report any unauthorized transactions within 30 days.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000002415 00000 n 
+0000002541 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4351
+%%EOF
